@@ -1,4 +1,4 @@
-#!/usr/bin/bash
+#!/bin/bash
 
 
 # this bash script allows you to check and clean the print heads of an
@@ -77,7 +77,7 @@ ecotank="$1"
 
 
 # simple connectivity test
-if ! ping -4 -c 1 -w 3 ${ecotank} &>/dev/null
+if ! ping -c 1 -W 3 ${ecotank} &>/dev/null
 then
 	echo "error: ${ecotank} is not responding to ping" >&2
 	exit 1
@@ -101,7 +101,8 @@ fi
 
 # warn on last cleanup
 now=$( date +%s )
-last=$( stat -c%Y "$0" )
+#last=$( stat -c%Y "$0" )
+last=$( stat -f %m "$0" )
 [ ! "$quiet" ] && [ $(( now - last )) -lt 2592000 ] && read -sp "last cleaning is less than a month ago: continue ? " && echo
 
 

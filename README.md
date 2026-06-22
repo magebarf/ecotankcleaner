@@ -1,6 +1,6 @@
 # Epson EcoTank cleaner
 
-Cleaning the print nozzles of an Epson EcoTank 2710 from Linux
+Cleaning the print nozzles of an Epson EcoTank 2710 from Linux/MacOS
 
 ![BK YMC pattern](pattern.webp)
 
@@ -36,9 +36,11 @@ _or_<br/>
 
 
 ## Compatibility
-
+### Printers
 - Epson EcoTank 2710
 
+### OS
+- MacOS (26/Tahoe confirmed)
 
 
 > [!NOTE]
