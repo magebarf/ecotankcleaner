@@ -1,16 +1,18 @@
 # Epson EcoTank cleaner
 
-Cleaning the print nozzles of an Epson EcoTank 2710 from Linux
+Cleaning the print nozzles of an Epson EcoTank printer from Linux
+(2710 and 4850 confirmed so far)
 
 ![BK YMC pattern](pattern.webp)
 
-This bash script allows you to check and clean the print heads of an Epson EcoTank 2710 printer accessible via network (USB not supported).
+This bash script allows you to check and clean the print heads of an Epson EcoTank printer accessible via network (USB not supported).
 
 The data sent to the printer was collected using `tshark` tool (listening to the Epson utility installed on Windows).
 
 > [!TIP]
-> _Tests have only been performed on the 2710 model : please let me know via a [new issue](https://github.com/patatetom/ecotankcleaner/issues/new/choose) if the script works on another EcoTank model._
-
+> _Tests have only been performed on the following models so far : please let me know via a [new issue](https://github.com/patatetom/ecotankcleaner/issues/new/choose) if the script works on another EcoTank model._
+> - 2710
+> - 4850
 
 
 ## Installation
